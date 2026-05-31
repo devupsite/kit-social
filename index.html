@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Carro Chefe · Kit Social & Campanhas 2025</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Poppins:wght@200;300;400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --preto:#181310;--carvao:#28201A;--offwhite:#F5F0E8;
+  --areia:#E0D5C5;--areia-esc:#C4B49A;--areia-bg:#EDE8DF;
+  --tijolo:#C94B2C;--cinza:#9A8F85;--musgo:#4A6040;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Lora',Georgia,serif;background:var(--offwhite);color:var(--preto);overflow-x:hidden}
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-track{background:var(--carvao)}
+::-webkit-scrollbar-thumb{background:#4a3828;border-radius:2px}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes revealLine{from{transform:scaleX(0);transform-origin:left}to{transform:scaleX(1);transform-origin:left}}
+
+/* ══ HEADER ══ */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:var(--preto);
+  padding:18px 60px;
+  display:flex;justify-content:space-between;align-items:center;
+  border-bottom:1px solid rgba(201,75,44,0.2);
+}
+.hl-c{font-family:'Poppins',sans-serif;font-size:7px;font-weight:200;letter-spacing:7px;color:rgba(245,240,232,0.45);text-transform:uppercase}
+.hl-r{height:1px;background:linear-gradient(90deg,var(--tijolo),transparent);margin:3px 0;animation:revealLine 1.4s ease forwards}
+.hl-ch{font-family:'Lora',serif;font-style:italic;font-size:20px;color:var(--offwhite);line-height:1}
+.header-meta{text-align:right;font-family:'Poppins',sans-serif;font-size:7px;letter-spacing:2px;text-transform:uppercase;color:#4a3828;line-height:2}
+.header-meta span{display:block;color:var(--cinza)}
+
+/* ══ SECTIONS ══ */
+.sec{padding:72px 60px;position:relative;overflow:hidden}
+.sec.dark{background:var(--carvao);border-bottom:1px solid #382a1e}
+.sec.deep{background:var(--preto);border-bottom:1px solid #382a1e}
+.sec.sand{background:var(--areia-bg);border-bottom:1px solid var(--areia)}
+.sec.light{background:var(--offwhite);border-bottom:1px solid var(--areia)}
+.sec-bg-num{position:absolute;right:60px;top:60px;font-family:'Poppins',sans-serif;font-size:140px;font-weight:700;color:rgba(201,75,44,0.035);line-height:1;letter-spacing:-6px;pointer-events:none;user-select:none}
+.sec.dark .sec-bg-num,.sec.deep .sec-bg-num{color:rgba(201,75,44,0.06)}
+
+.sec-label{font-family:'Poppins',sans-serif;font-size:7px;letter-spacing:5px;text-transform:uppercase;color:var(--cinza);margin-bottom:12px;display:flex;align-items:center;gap:12px}
+.sec-label::after{content:'';height:1px;width:50px;background:var(--areia);flex-shrink:0}
+.sec-label.fire{color:var(--tijolo)}
+.sec-label.fire::after{background:rgba(201,75,44,0.35)}
+.sec-label.moss{color:var(--musgo)}
+.sec-label.moss::after{background:rgba(74,96,64,0.4)}
+.sec.dark .sec-label::after,.sec.deep .sec-label::after{background:#382a1e}
+
+.sec-title{font-family:'Lora',serif;font-style:italic;font-size:34px;color:var(--preto);margin-bottom:8px;line-height:1.15}
+.sec.dark .sec-title,.sec.deep .sec-title{color:var(--offwhite)}
+.sec-sub{font-family:'Poppins',sans-serif;font-size:11px;line-height:1.95;max-width:580px;margin-bottom:48px;color:var(--cinza)}
+.sec.light .sec-sub{color:var(--carvao)}
+
+/* ══ INTRO ══ */
+.intro-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-bottom:40px}
+.i-stat{border-left:2px solid var(--tijolo);padding-left:18px}
+.i-stat-n{font-family:'Poppins',sans-serif;font-size:44px;font-weight:200;color:var(--tijolo);line-height:1}
+.i-stat-l{font-family:'Poppins',sans-serif;font-size:8px;letter-spacing:2px;text-transform:uppercase;color:var(--cinza);margin-top:5px}
+.intro-note{border-top:1px solid var(--areia);padding-top:22px;font-family:'Poppins',sans-serif;font-size:11px;color:var(--carvao);line-height:2}
+.intro-note strong{color:var(--preto);font-weight:500}
+
+/* ══ TEMPLATES GRID (3-col feed) ══ */
+.tpl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.tpl-item{display:flex;flex-direction:column;gap:10px}
+.tpl-caption{font-family:'Poppins',sans-serif;font-size:7px;letter-spacing:3px;text-transform:uppercase;color:var(--cinza)}
+.tpl-caption.fire{color:var(--tijolo)}
+.tpl-note{font-family:'Poppins',sans-serif;font-size:8.5px;color:var(--areia-esc);line-height:1.85}
+.sec.light .tpl-note{color:var(--cinza)}
+
+/* ══ INSTAGRAM POST 1:1 ══ */
+.ig-post{aspect-ratio:1/1;position:relative;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease;cursor:default}
+.ig-post:hover{transform:translateY(-5px);box-shadow:0 24px 64px rgba(0,0,0,0.3)}
+
+/* Logo small */
+.post-logo{display:flex;flex-direction:column}
+.pl-c{font-family:'Poppins',sans-serif;font-size:6px;font-weight:200;letter-spacing:5px;color:rgba(245,240,232,0.4);text-transform:uppercase}
+.pl-r{height:1px;background:linear-gradient(90deg,var(--tijolo),transparent);margin:3px 0}
+.pl-ch{font-family:'Lora',serif;font-style:italic;font-size:17px;color:var(--offwhite);line-height:1}
+.post-hdr{position:absolute;top:18px;left:18px;right:18px;display:flex;justify-content:space-between;align-items:flex-start;z-index:2}
+.post-loc{font-family:'Poppins',sans-serif;font-size:6px;letter-spacing:2px;color:rgba(245,240,232,0.28);text-transform:uppercase}
+.post-body{position:absolute;bottom:18px;left:18px;right:18px;z-index:2}
+.post-tag{font-family:'Poppins',sans-serif;font-size:6px;letter-spacing:3px;text-transform:uppercase;color:var(--tijolo);margin-bottom:6px}
+.post-h{font-family:'Lora',serif;font-style:italic;color:var(--offwhite);line-height:1.08;margin-bottom:8px}
+.ph-lg{font-size:30px}
+.ph-md{font-size:24px}
+.ph-sm{font-size:19px}
+.post-info{font-family:'Poppins',sans-serif;font-size:8px;color:var(--cinza);line-height:1.75}
+.post-sep{display:flex;align-items:center;gap:5px;margin:8px 0}
+.ps-line{flex:1;height:1px}
+.ps-l1{background:linear-gradient(90deg,rgba(201,75,44,0.5),transparent)}
+.ps-l2{background:linear-gradient(90deg,transparent,rgba(201,75,44,0.5))}
+.ps-dia{width:4px;height:4px;background:var(--tijolo);transform:rotate(45deg);flex-shrink:0}
+
+/* Post 1: Show/Pagode */
+.p-show{background:var(--preto)}
+.p-show .bg-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(201,75,44,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(201,75,44,0.04) 1px,transparent 1px);background-size:32px 32px}
+.p-show .bg-glow{position:absolute;bottom:0;left:0;right:0;height:55%;background:linear-gradient(to top,rgba(201,75,44,0.1),transparent)}
+
+/* Post 2: Festa Privada */
+.p-festa{background:var(--carvao)}
+.p-festa .bg-diag{position:absolute;inset:0;background-image:repeating-linear-gradient(45deg,rgba(201,75,44,0.04) 0,rgba(201,75,44,0.04) 1px,transparent 1px,transparent 16px)}
+.p-festa .bg-rad{position:absolute;top:0;right:0;width:200px;height:200px;background:radial-gradient(circle at top right,rgba(201,75,44,0.07),transparent 65%)}
+.p-frame{position:absolute;inset:12px;pointer-events:none;z-index:1}
+.pf-c{position:absolute;width:14px;height:14px}
+.pf-c.tl{top:0;left:0;border-top:1px solid rgba(201,75,44,0.45);border-left:1px solid rgba(201,75,44,0.45)}
+.pf-c.tr{top:0;right:0;border-top:1px solid rgba(201,75,44,0.45);border-right:1px solid rgba(201,75,44,0.45)}
+.pf-c.bl{bottom:0;left:0;border-bottom:1px solid rgba(201,75,44,0.45);border-left:1px solid rgba(201,75,44,0.45)}
+.pf-c.br{bottom:0;right:0;border-bottom:1px solid rgba(201,75,44,0.45);border-right:1px solid rgba(201,75,44,0.45)}
+
+/* Post 3: Corporativo */
+.p-corp{background:var(--tijolo)}
+.p-corp .bg-ghost{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-family:'Lora',serif;font-style:italic;font-size:120px;color:rgba(245,240,232,0.05);line-height:1;pointer-events:none}
+.corp-div{width:36px;height:1px;background:rgba(245,240,232,0.45);margin:10px 0}
+.p-corp .post-tag{color:rgba(245,240,232,0.7)}
+.p-corp .post-h{color:var(--offwhite)}
+.p-corp .post-info{color:rgba(245,240,232,0.7)}
+.p-corp .post-loc{color:rgba(245,240,232,0.45)}
+
+/* ══ STORIES GRID ══ */
+.story-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:40px;max-width:640px}
+.story-item{display:flex;flex-direction:column;gap:10px}
+.ig-story{aspect-ratio:9/16;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;transition:transform .3s ease,box-shadow .3s ease;cursor:default}
+.ig-story:hover{transform:translateY(-5px);box-shadow:0 24px 64px rgba(0,0,0,0.25)}
+
+/* Story shared */
+.s-bars{position:absolute;top:10px;left:14px;right:14px;display:flex;gap:3px;z-index:3}
+.s-bar{height:2px;border-radius:1px;background:rgba(245,240,232,0.22)}
+.s-bar.on{background:rgba(245,240,232,0.75)}
+.s-avatar{position:absolute;top:20px;left:14px;display:flex;align-items:center;gap:7px;z-index:3}
+.s-ava-ring{width:27px;height:27px;border-radius:50%;border:1.5px solid var(--tijolo);display:flex;align-items:center;justify-content:center}
+.s-ava-ring span{font-family:'Lora',serif;font-style:italic;font-size:10px}
+.s-handle{font-family:'Poppins',sans-serif;font-size:8px;font-weight:500}
+.s-top{padding:72px 22px 0;position:relative;z-index:2}
+.s-eyebrow{font-family:'Poppins',sans-serif;font-size:6px;letter-spacing:4px;text-transform:uppercase;margin-bottom:10px}
+.s-headline{font-family:'Lora',serif;font-style:italic;font-size:34px;line-height:1.05}
+.s-details{font-family:'Poppins',sans-serif;font-size:8px;line-height:2;margin-top:14px}
+.s-bottom{padding:0 22px 22px;position:relative;z-index:2}
+.s-cta{font-family:'Poppins',sans-serif;font-size:7px;letter-spacing:1.5px;display:flex;align-items:center;gap:6px;margin-bottom:7px}
+.s-arrow{color:var(--tijolo)}
+.s-logo-sm{font-family:'Lora',serif;font-style:italic}
+
+/* Story 1: Show - dark */
+.s-show{background:var(--preto)}
+.s-show .bg-diag{position:absolute;inset:0;background-image:repeating-linear-gradient(135deg,rgba(201,75,44,0.04) 0,rgba(201,75,44,0.04) 1px,transparent 1px,transparent 22px)}
+.s-show .bg-glow{position:absolute;bottom:0;left:0;right:0;height:40%;background:linear-gradient(to top,rgba(201,75,44,0.12),transparent)}
+.s-show .s-ava-ring span{color:var(--offwhite)}
+.s-show .s-handle{color:var(--offwhite)}
+.s-show .s-eyebrow{color:rgba(245,240,232,0.5)}
+.s-show .s-headline{color:var(--offwhite)}
+.s-show .s-details{color:rgba(245,240,232,0.65)}
+.s-show .s-cta{color:rgba(245,240,232,0.45)}
+.s-show .s-logo-sm{font-size:13px;color:rgba(245,240,232,0.28)}
+
+/* Story 2: Reserva - light */
+.s-res{background:var(--areia-bg)}
+.s-res .bg-vline{position:absolute;left:22px;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--tijolo),transparent)}
+.s-res .s-bar{background:rgba(24,19,16,0.18)}
+.s-res .s-bar.on{background:rgba(24,19,16,0.55)}
+.s-res .s-ava-ring span{color:var(--preto)}
+.s-res .s-handle{color:var(--preto)}
+.s-res .s-eyebrow{color:rgba(24,19,16,0.4)}
+.s-res .s-headline{color:var(--preto)}
+.s-res .s-details{color:rgba(24,19,16,0.55)}
+.s-res .s-cta{color:rgba(24,19,16,0.4)}
+.s-res .s-logo-sm{font-size:13px;color:rgba(24,19,16,0.28)}
+
+/* Check list */
+.s-checks{display:flex;flex-direction:column;gap:8px;margin-bottom:14px}
+.s-check{display:flex;align-items:center;gap:8px;font-family:'Poppins',sans-serif;font-size:8px;color:var(--carvao)}
+.s-diamond{width:5px;height:5px;background:var(--tijolo);transform:rotate(45deg);flex-shrink:0}
+
+/* ══ CAMPAIGN CARDS ══ */
+.camp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:40px}
+.camp-card{background:var(--preto);padding:44px 30px;position:relative;overflow:hidden;transition:background .25s}
+.camp-card:hover{background:#1e1510}
+.camp-ghost-n{position:absolute;right:16px;top:14px;font-family:'Poppins',sans-serif;font-size:80px;font-weight:200;color:rgba(201,75,44,0.05);line-height:1;pointer-events:none;user-select:none}
+.camp-lbl{font-family:'Poppins',sans-serif;font-size:7px;letter-spacing:4px;text-transform:uppercase;color:var(--tijolo);margin-bottom:22px}
+.camp-title{font-family:'Lora',serif;font-style:italic;font-size:28px;color:var(--offwhite);line-height:1.15;margin-bottom:16px}
+.camp-body{font-family:'Poppins',sans-serif;font-size:10px;color:var(--cinza);line-height:2;margin-bottom:22px}
+.camp-copy{font-family:'Lora',serif;font-style:italic;font-size:13px;color:var(--areia-esc);border-left:2px solid rgba(201,75,44,0.3);padding-left:14px;line-height:1.75;margin-bottom:20px}
+.camp-tag{display:inline-flex;font-family:'Poppins',sans-serif;font-size:7px;letter-spacing:2px;text-transform:uppercase;color:var(--cinza);border:1px solid rgba(154,143,133,0.28);padding:5px 10px}
+
+/* ══ VOICE CARDS ══ */
+.voice-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:40px}
+.v-card{background:var(--areia-bg);padding:28px;border-top:2px solid var(--tijolo);transition:box-shadow .2s}
+.v-card:hover{box-shadow:0 8px 28px rgba(0,0,0,0.07)}
+.v-channel{font-family:'Poppins',sans-serif;font-size:7px;letter-spacing:3px;text-transform:uppercase;color:var(--tijolo);margin-bottom:12px}
+.v-text{font-family:'Lora',serif;font-style:italic;font-size:15px;color:var(--preto);line-height:1.7;margin-bottom:16px}
+.v-note{font-family:'Poppins',sans-serif;font-size:8.5px;color:var(--cinza);border-top:1px solid var(--areia);padding-top:10px;line-height:1.75}
+
+/* ══ REFERENCE ══ */
+.ref-strip{display:flex;gap:2px;margin-top:36px;flex-wrap:wrap}
+.ref-sw{flex:1;min-width:60px}
+.ref-blk{height:38px}
+.ref-nm{font-family:'Poppins',sans-serif;font-size:7px;letter-spacing:1px;margin-top:5px}
+.ref-type-pair{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:44px}
+.ref-type-col{border-left:2px solid rgba(201,75,44,0.3);padding-left:20px}
+.ref-type-lbl{font-family:'Poppins',sans-serif;font-size:7px;letter-spacing:3px;text-transform:uppercase;color:var(--tijolo);margin-bottom:10px}
+.ref-type-sample-s{font-family:'Lora',serif;font-style:italic;font-size:28px;color:var(--offwhite);line-height:1.1}
+.ref-type-sample-p{font-family:'Poppins',sans-serif;font-weight:200;font-size:22px;letter-spacing:4px;color:var(--areia-esc);text-transform:uppercase;line-height:1.2}
+.ref-type-sub{font-family:'Poppins',sans-serif;font-size:8.5px;color:var(--cinza);margin-top:7px}
+
+/* ══ FOOTER ══ */
+.doc-footer{background:var(--preto);padding:38px 60px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(201,75,44,0.15)}
+.footer-logo .fl-c{font-family:'Poppins',sans-serif;font-size:7px;font-weight:200;letter-spacing:6px;color:rgba(245,240,232,0.4);text-transform:uppercase}
+.footer-logo .fl-r{height:1px;background:linear-gradient(90deg,var(--tijolo),transparent);margin:4px 0}
+.footer-logo .fl-ch{font-family:'Lora',serif;font-style:italic;font-size:20px;color:var(--offwhite);line-height:1}
+.footer-info{text-align:right;font-family:'Poppins',sans-serif;font-size:7px;letter-spacing:2px;color:#4a3828;text-transform:uppercase;line-height:2.2}
+.footer-info span{display:block;color:var(--cinza)}
+
+/* ══ RESPONSIVE ══ */
+@media(max-width:900px){
+  .sec{padding:52px 20px}
+  .site-header{padding:14px 20px}
+  .tpl-grid{grid-template-columns:1fr}
+  .story-grid{grid-template-columns:1fr;max-width:300px}
+  .camp-grid{grid-template-columns:1fr}
+  .voice-grid{grid-template-columns:1fr}
+  .intro-stats{grid-template-columns:repeat(2,1fr)}
+  .ref-type-pair{grid-template-columns:1fr}
+  .doc-footer{flex-direction:column;gap:20px;text-align:center}
+  .footer-info{text-align:center}
+}
+</style>
+</head>
+<body>
+
+<!-- ══════════════ HEADER ══════════════ -->
+<header class="site-header">
+  <div>
+    <div class="hl-c">Carro</div>
+    <div class="hl-r"></div>
+    <div class="hl-ch">Chefe</div>
+  </div>
+  <div class="header-meta">
+    <span>Kit Social &amp; Campanhas · v1.0</span>
+    UP Agência · Uso Interno<br>
+    Cidade Líder · Zona Leste · SP · 2025
+  </div>
+</header>
+
+<!-- ══════════════ 01 · APRESENTAÇÃO ══════════════ -->
+<div class="sec light">
+  <div class="sec-bg-num">01</div>
+  <div class="sec-label moss">Kit de Identidade Aplicada</div>
+  <div class="sec-title">Social &amp; Campanhas 2025</div>
+  <div class="sec-sub">Extensão prática do Brand Book v1.0. Templates prontos para uso nas principais plataformas digitais, com copy e hierarquia visual alinhadas ao sistema de identidade e à voz de marca estabelecidos.</div>
+
+  <div class="intro-stats">
+    <div class="i-stat"><div class="i-stat-n">05</div><div class="i-stat-l">Templates Finalizados</div></div>
+    <div class="i-stat"><div class="i-stat-n">03</div><div class="i-stat-l">Conceitos de Campanha</div></div>
+    <div class="i-stat"><div class="i-stat-n">04</div><div class="i-stat-l">Copies por Canal</div></div>
+    <div class="i-stat"><div class="i-stat-n">01</div><div class="i-stat-l">Sistema de Referência</div></div>
+  </div>
+
+  <div class="intro-note">
+    Todos os assets seguem o sistema tipográfico <strong>Lora + Poppins</strong>, a paleta primária com acento <strong>Tijolo Paulistano #C94B2C</strong>, o arquétipo <strong>"O Dono do Pedaço"</strong> e a tagline "Aqui é o lugar." — conforme Brand Book v1.0. Destinado a Instagram, campanhas digitais e materiais de atendimento comercial.
+  </div>
+</div>
+
+<!-- ══════════════ 02 · POSTS FEED 1:1 ══════════════ -->
+<div class="sec dark">
+  <div class="sec-bg-num">02</div>
+  <div class="sec-label fire">Instagram · Feed</div>
+  <div class="sec-title">Posts Quadrados · 1:1</div>
+  <div class="sec-sub">Três variações por contexto de comunicação: show/evento aberto, festa privada e evento corporativo. Cada template usa uma hierarquia tipográfica distinta dentro do mesmo sistema.</div>
+
+  <div class="tpl-grid">
+
+    <!-- ── TEMPLATE 01 · SHOW ── -->
+    <div class="tpl-item">
+      <div class="tpl-caption fire">01 · Show &amp; Eventos Abertos</div>
+      <div class="ig-post p-show">
+        <div class="bg-grid"></div>
+        <div class="bg-glow"></div>
+
+        <div class="post-hdr">
+          <div class="post-logo">
+            <div class="pl-c">Carro</div>
+            <div class="pl-r"></div>
+            <div class="pl-ch">Chefe</div>
+          </div>
+          <div class="post-loc">Cidade Líder · ZL</div>
+        </div>
+
+        <div class="post-body">
+          <div class="post-tag">Esta Semana · Entrada Gratuita</div>
+          <div class="post-h ph-lg">Pagode.<br>Sábado.<br>Aqui.</div>
+          <div class="post-sep">
+            <div class="ps-line ps-l1"></div>
+            <div class="ps-dia"></div>
+            <div class="ps-line ps-l2"></div>
+          </div>
+          <div class="post-info">Portão: 20h · Zona Leste · São Paulo<br>Reserve sua mesa: link na bio</div>
+        </div>
+      </div>
+      <div class="tpl-note">Fundo escuro com grid tijolo. Headline em 3 palavras — cada palavra em linha própria cria ritmo visual. Uso: anúncio semanal de show, noite temática, pagode, sertanejo, samba.</div>
+    </div>
+
+    <!-- ── TEMPLATE 02 · FESTA PRIVADA ── -->
+    <div class="tpl-item">
+      <div class="tpl-caption fire">02 · Festa Privada</div>
+      <div class="ig-post p-festa">
+        <div class="bg-diag"></div>
+        <div class="bg-rad"></div>
+        <div class="p-frame">
+          <div class="pf-c tl"></div>
+          <div class="pf-c tr"></div>
+          <div class="pf-c bl"></div>
+          <div class="pf-c br"></div>
+        </div>
+
+        <div class="post-hdr">
+          <div class="post-logo">
+            <div class="pl-c">Carro</div>
+            <div class="pl-r"></div>
+            <div class="pl-ch">Chefe</div>
+          </div>
+          <div style="font-family:'Poppins',sans-serif;font-size:6px;letter-spacing:2px;text-transform:uppercase;color:rgba(245,240,232,0.28)">Reservas 2025</div>
+        </div>
+
+        <div class="post-body">
+          <div class="post-tag">Espaço Disponível</div>
+          <div class="post-h ph-md">Seu aniversário<br>merece um<br>endereço certo.</div>
+          <div class="post-sep">
+            <div class="ps-line ps-l1"></div>
+            <div class="ps-dia"></div>
+            <div class="ps-line ps-l2"></div>
+          </div>
+          <div class="post-info">Festas · Formaturas · Batizados<br>Entre pelo direct ou WhatsApp</div>
+        </div>
+      </div>
+      <div class="tpl-note">Moldura editorial reforça caráter premium — elemento do brand book. Padrão diagonal no fundo cria textura sem poluir. Uso: captação de reservas, datas especiais, eventos privados.</div>
+    </div>
+
+    <!-- ── TEMPLATE 03 · CORPORATIVO ── -->
+    <div class="tpl-item">
+      <div class="tpl-caption fire">03 · Eventos Corporativos</div>
+      <div class="ig-post p-corp">
+        <div class="bg-ghost">Cc</div>
+
+        <div class="post-hdr">
+          <div style="font-family:'Poppins',sans-serif;font-size:6px;letter-spacing:4px;text-transform:uppercase;color:rgba(245,240,232,0.7)">Corporativo</div>
+          <div style="font-family:'Poppins',sans-serif;font-size:6px;letter-spacing:2px;text-transform:uppercase;color:rgba(245,240,232,0.45)">Cidade Líder · SP</div>
+        </div>
+
+        <div class="post-body">
+          <div class="post-tag">Fim de Ano · Confraternizações</div>
+          <div class="post-h ph-md">Um orçamento.<br>Uma ligação.<br>Um endereço.</div>
+          <div class="corp-div"></div>
+          <div class="post-info">Camarotes · Bar · Música ao Vivo<br>Até 300 pessoas · Proposta em 24h</div>
+        </div>
+      </div>
+      <div class="tpl-note">Fundo tijolo comunica energia e distinção territorial. Copy "um + um + um" ativa o diferencial operacional do brand book. Uso: B2B, RH corporativo, captação de confraternizações.</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══════════════ 03 · STORIES 9:16 ══════════════ -->
+<div class="sec sand">
+  <div class="sec-bg-num">03</div>
+  <div class="sec-label fire">Instagram · Stories</div>
+  <div class="sec-title">Stories Verticais · 9:16</div>
+  <div class="sec-sub">Dois formatos de alto impacto: anúncio de evento da semana e captação de reservas. Hierarquia visual clara e CTA direto no ponto de decisão.</div>
+
+  <div class="story-grid">
+
+    <!-- ── STORY 01 · SHOW ── -->
+    <div class="story-item">
+      <div class="tpl-caption fire">01 · Show da Semana</div>
+      <div class="ig-story s-show">
+        <div class="bg-diag"></div>
+        <div class="bg-glow"></div>
+
+        <div class="s-bars">
+          <div class="s-bar on" style="flex:1.4"></div>
+          <div class="s-bar" style="flex:1"></div>
+          <div class="s-bar" style="flex:1"></div>
+        </div>
+        <div class="s-avatar" style="top:22px">
+          <div class="s-ava-ring"><span style="color:var(--offwhite)">Cc</span></div>
+          <span class="s-handle">carrochefe</span>
+        </div>
+
+        <div class="s-top">
+          <div class="s-eyebrow">Esta Semana · Carro Chefe</div>
+          <div class="s-headline">Aqui é<br>o lugar.</div>
+          <div class="s-details">Pagode ao vivo · Sábado<br>Portões abertos às 20h<br>Entrada gratuita · ZL</div>
+        </div>
+
+        <div class="s-bottom">
+          <div class="s-cta">
+            <span>Reserve sua mesa</span>
+            <span class="s-arrow">↑</span>
+          </div>
+          <div class="s-logo-sm" style="font-size:13px;color:rgba(245,240,232,0.28)">Chefe</div>
+        </div>
+      </div>
+      <div class="tpl-note" style="color:var(--carvao)">Tagline da marca como headline do story. Padrão diagonal + glow sutil. Progress bar e avatar simulam comportamento real da plataforma.</div>
+    </div>
+
+    <!-- ── STORY 02 · RESERVAS ── -->
+    <div class="story-item">
+      <div class="tpl-caption">02 · Reserve Sua Data</div>
+      <div class="ig-story s-res">
+        <div class="bg-vline"></div>
+
+        <div class="s-bars">
+          <div class="s-bar on" style="flex:2"></div>
+          <div class="s-bar" style="flex:1"></div>
+        </div>
+        <div class="s-avatar" style="top:22px">
+          <div class="s-ava-ring" style="border-color:var(--tijolo)"><span style="color:var(--preto)">Cc</span></div>
+          <span class="s-handle" style="color:var(--preto)">carrochefe</span>
+        </div>
+
+        <div class="s-top">
+          <div class="s-eyebrow" style="color:rgba(24,19,16,0.4)">Seu Evento · Seu Endereço</div>
+          <div class="s-headline" style="color:var(--preto)">Datas<br>abertas<br>2025.</div>
+        </div>
+
+        <div class="s-bottom">
+          <div class="s-checks">
+            <div class="s-check"><div class="s-diamond"></div><span>Espaço completo + bar incluso</span></div>
+            <div class="s-check"><div class="s-diamond"></div><span>Música ao vivo na proposta</span></div>
+            <div class="s-check"><div class="s-diamond"></div><span>Zero fornecedores separados</span></div>
+            <div class="s-check"><div class="s-diamond"></div><span>Orçamento em até 24h</span></div>
+          </div>
+          <div class="s-cta" style="color:rgba(24,19,16,0.4)">
+            <span>Entre em contato</span>
+            <span style="color:var(--tijolo);font-size:10px">↑</span>
+          </div>
+          <div class="s-logo-sm" style="font-size:13px;color:rgba(24,19,16,0.28)">Chefe</div>
+        </div>
+      </div>
+      <div class="tpl-note" style="color:var(--carvao)">Fundo areia cria contraste no feed de stories. Check-list ativa o diferencial "tudo num só lugar" diretamente — cada ponto responde a uma objeção real do organizador de evento.</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══════════════ 04 · CONCEITOS DE CAMPANHA ══════════════ -->
+<div class="sec deep">
+  <div class="sec-bg-num">04</div>
+  <div class="sec-label fire">Campanhas</div>
+  <div class="sec-title">Três Ângulos Estratégicos</div>
+  <div class="sec-sub">Cada conceito ativa um diferencial distinto do Brand Book — território, hospitalidade e conveniência. Para uso em campanhas pagas, email marketing e materiais de apresentação.</div>
+
+  <div class="camp-grid">
+
+    <div class="camp-card">
+      <div class="camp-ghost-n">01</div>
+      <div class="camp-lbl">Campanha · Território</div>
+      <div class="camp-title">O bairro<br>tem dono.</div>
+      <div class="camp-body">Reforça o posicionamento territorial de Cidade Líder. Ativa o senso de pertencimento na Zona Leste e diferencia o Carro Chefe de alternativas fora do bairro. Ideal para awareness e reconhecimento de marca.</div>
+      <div class="camp-copy">"Cidade Líder não precisava sair da Zona Leste pra ter um espaço à altura. O Carro Chefe chegou — e agora o bairro tem um endereço de referência."</div>
+      <div class="camp-tag">Awareness · Pertencimento · ZL</div>
+    </div>
+
+    <div class="camp-card">
+      <div class="camp-ghost-n">02</div>
+      <div class="camp-lbl">Campanha · Hospitalidade</div>
+      <div class="camp-title">Tratado como<br>família.</div>
+      <div class="camp-body">Explora o arquétipo "O Dono do Pedaço". Fidelização e indicação orgânica por reconhecimento emocional. Conteúdo gerado por usuários, depoimentos e posts de retorno são o principal veículo.</div>
+      <div class="camp-copy">"Aqui o dono te chama pelo nome. A equipe sabe o que você gosta. Esse tipo de tratamento não se contrata — se constrói. Venha uma vez, você entende."</div>
+      <div class="camp-tag">Fidelização · UGC · Depoimentos</div>
+    </div>
+
+    <div class="camp-card">
+      <div class="camp-ghost-n">03</div>
+      <div class="camp-lbl">Campanha · Conveniência</div>
+      <div class="camp-title">Um orçamento.<br>Uma data.<br>Pronto.</div>
+      <div class="camp-body">Comunica o diferencial operacional para o decisor de eventos. Elimina a objeção de complexidade logística. Campanha focada em conversão: quem organiza evento sabe o valor de resolver tudo em um lugar.</div>
+      <div class="camp-copy">"Espaço, bar, camarote e música num único contrato. Você faz uma ligação — a gente entrega a festa. Simples assim."</div>
+      <div class="camp-tag">B2B · Conversão · Eficiência</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══════════════ 05 · VOZ DE MARCA ══════════════ -->
+<div class="sec light">
+  <div class="sec-bg-num">05</div>
+  <div class="sec-label">Voz de Marca</div>
+  <div class="sec-title">Copies por Canal</div>
+  <div class="sec-sub">Exemplos calibrados à personalidade da marca: acolhedor, animado, acessível, confiável e "do bairro" — sem cair em genérico, sem ser frenético. Cada copy justificado pela situação de comunicação.</div>
+
+  <div class="voice-grid">
+
+    <div class="v-card">
+      <div class="v-channel">Feed · Anúncio de Show</div>
+      <div class="v-text">"Pagode, mesa garantida e bom drinque. Sábado no Carro Chefe — portão aberto das 20h. Garante a sua antes de lotar."</div>
+      <div class="v-note">Tom: Direto, urgente, familiar. Sem exclamação — a energia está nas palavras, não nos recursos gráficos. "Garante a sua" cria senso de escassez sem apelo forçado.</div>
+    </div>
+
+    <div class="v-card">
+      <div class="v-channel">Story · Festa Privada</div>
+      <div class="v-text">"Aniversário de 15 anos, formatura ou aquele batizado especial — tem data que merece endereço certo. Arraste e vê o que a gente faz por você."</div>
+      <div class="v-note">Tom: Caloroso, evoca a ocasião. "A gente faz por você" aproxima a marca. Não faz promessa genérica — fala do momento, não do serviço.</div>
+    </div>
+
+    <div class="v-card">
+      <div class="v-channel">DM · Resposta Corporativa</div>
+      <div class="v-text">"Oi! Confraternização de fim de ano com música, bar e camarote? Tudo aqui num só lugar. Mando a proposta com valores hoje mesmo — qual o tamanho do grupo?"</div>
+      <div class="v-note">Tom: Prestativo, ágil, sem burocracia. Já inclui o próximo passo na mesma mensagem (proposta + pergunta qualificadora). Sem formalidade desnecessária.</div>
+    </div>
+
+    <div class="v-card">
+      <div class="v-channel">Bio · Instagram</div>
+      <div class="v-text">"O espaço da Zona Leste pra quem quer celebrar de verdade. Shows · Festas · Eventos 📍 Cidade Líder · SP"</div>
+      <div class="v-note">Tom: Territorial, declarativo. "Zona Leste" é posicionamento, não só endereço — responde a quem pesquisa por localização. Categorias (Shows · Festas · Eventos) facilitam busca por nicho.</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══════════════ 06 · REFERÊNCIA RÁPIDA ══════════════ -->
+<div class="sec dark">
+  <div class="sec-bg-num">06</div>
+  <div class="sec-label fire">Referência</div>
+  <div class="sec-title">Sistema nas Aplicações</div>
+  <div class="sec-sub">Paleta e tipografia conforme Brand Book v1.0. Acento Tijolo Paulistano como ponto de contato visual em todos os canais digitais.</div>
+
+  <div class="ref-strip">
+    <div class="ref-sw">
+      <div class="ref-blk" style="background:#C94B2C"></div>
+      <div class="ref-nm" style="color:var(--areia-esc)">Tijolo #C94B2C</div>
+      <div class="ref-nm" style="color:var(--cinza);font-size:6.5px;margin-top:2px">Principal · CTAs</div>
+    </div>
+    <div class="ref-sw">
+      <div class="ref-blk" style="background:#181310"></div>
+      <div class="ref-nm" style="color:var(--cinza)">Preto #181310</div>
+      <div class="ref-nm" style="color:#4a3828;font-size:6.5px;margin-top:2px">Fundo Principal</div>
+    </div>
+    <div class="ref-sw">
+      <div class="ref-blk" style="background:#28201A"></div>
+      <div class="ref-nm" style="color:var(--cinza)">Carvão #28201A</div>
+      <div class="ref-nm" style="color:#4a3828;font-size:6.5px;margin-top:2px">Fundo Alt.</div>
+    </div>
+    <div class="ref-sw">
+      <div class="ref-blk" style="background:#F5F0E8;border:1px solid #C4B49A"></div>
+      <div class="ref-nm" style="color:var(--cinza)">Offwhite #F5F0E8</div>
+      <div class="ref-nm" style="color:#4a3828;font-size:6.5px;margin-top:2px">Fundo Claro</div>
+    </div>
+    <div class="ref-sw">
+      <div class="ref-blk" style="background:#E0D5C5"></div>
+      <div class="ref-nm" style="color:var(--cinza)">Areia #E0D5C5</div>
+      <div class="ref-nm" style="color:#4a3828;font-size:6.5px;margin-top:2px">Bordas</div>
+    </div>
+    <div class="ref-sw">
+      <div class="ref-blk" style="background:#C4B49A"></div>
+      <div class="ref-nm" style="color:var(--cinza)">Areia Esc. #C4B49A</div>
+      <div class="ref-nm" style="color:#4a3828;font-size:6.5px;margin-top:2px">Texto Sec.</div>
+    </div>
+    <div class="ref-sw">
+      <div class="ref-blk" style="background:#9A8F85"></div>
+      <div class="ref-nm" style="color:var(--cinza)">Cinza #9A8F85</div>
+      <div class="ref-nm" style="color:#4a3828;font-size:6.5px;margin-top:2px">Labels</div>
+    </div>
+    <div class="ref-sw">
+      <div class="ref-blk" style="background:#4A6040"></div>
+      <div class="ref-nm" style="color:var(--cinza)">Musgo #4A6040</div>
+      <div class="ref-nm" style="color:#4a3828;font-size:6.5px;margin-top:2px">Acento Ter.</div>
+    </div>
+  </div>
+
+  <div class="ref-type-pair">
+    <div class="ref-type-col">
+      <div class="ref-type-lbl">Tipografia Display</div>
+      <div class="ref-type-sample-s">Lora Italic</div>
+      <div class="ref-type-sub">Headlines · Taglines · Quotes · Posters de Evento · Cartão de Visita</div>
+    </div>
+    <div class="ref-type-col">
+      <div class="ref-type-lbl">Tipografia Funcional</div>
+      <div class="ref-type-sample-p">Poppins Light</div>
+      <div class="ref-type-sub">Labels · Corpo · UI Elements · Chips de Evento · Metatexto</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer class="doc-footer">
+  <div class="footer-logo">
+    <div class="fl-c">Carro</div>
+    <div class="fl-r"></div>
+    <div class="fl-ch">Chefe</div>
+  </div>
+  <div class="footer-info">
+    <span>Kit Social &amp; Campanhas · v1.0</span>
+    Extensão do Brand Book v1.0<br>
+    UP Agência · Uso Interno · 2025
+  </div>
+</footer>
+
+</body>
+</html>
